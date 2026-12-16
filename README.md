@@ -14,6 +14,22 @@ Instagram: https://www.instagram.com/qualityice.925
 6. Verificar: npm run verificar
 7. Deten con Ctrl + C, cierra VS Code y sube el ZIP tal cual a Canvas.
 
+## Desplegar en Cloudflare Pages
+
+El repositorio ya esta publicado en GitHub: https://github.com/lopezr17000-wq/quality-ice
+
+1. En Cloudflare, abre **Workers & Pages** y crea una aplicacion de **Pages** importando un repositorio Git.
+2. Conecta GitHub y selecciona `lopezr17000-wq/quality-ice`.
+3. Configura el proyecto con estos valores:
+   - Nombre del proyecto: `quality-ice`
+   - Rama de produccion: `main`
+   - Comando de compilacion: `npm run build`
+   - Directorio de salida: `dist`
+   - Directorio raiz: `/` (raiz del repositorio)
+4. Inicia el despliegue. Cloudflare construira el sitio y mostrara la direccion publica `https://quality-ice.pages.dev` cuando termine.
+
+No hace falta agregar un adaptador de Cloudflare: este proyecto genera paginas estaticas con Astro y publica el contenido de `dist`.
+
 ## Que califica E3 y donde esta
 - Todas las paginas completas: src/pages/index, catalogo, nosotros, cuidado, contacto
 - Diseno fiel al plan: pack/plan.pdf + pack/brief.md
