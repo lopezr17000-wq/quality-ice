@@ -5,7 +5,7 @@ const { title="Quality Ice - Plata .925 y moissanita", desc="Joyeria urbana fina
 const ruta = Astro.url.pathname;
 const activa = (r) => ruta === r || (r !== "/" && ruta.startsWith(r)) ? "page" : undefined;
 ---
-<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title}</title><meta name="description" content={desc}/></head>
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{title}</title><meta name="description" content={desc}/><meta name="google-site-verification" content="6EjHhSGZB42nDFiz8ZaCTDNwyNr-xkOaChuy37XNf1I" /></head>
 <body><a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="top"><div class="wrap nav"><a class="logo" href="/">QUALITY ICE<small>PLATA .925 &bull; MOISSANITA</small></a><nav class="nav-links" aria-label="Navegacion principal"><a href="/" aria-current={activa("/")}>Inicio</a><a href="/catalogo" aria-current={activa("/catalogo")}>Catalogo</a><a href="/nosotros" aria-current={activa("/nosotros")}>Nosotros</a><a href="/cuidado" aria-current={activa("/cuidado")}>Cuidado</a><a href="/contacto" aria-current={activa("/contacto")}>Contacto</a></nav><a class="btn" href="https://www.instagram.com/qualityice.925" target="_blank" rel="noopener">Pedir por Instagram</a></div></header>
 <main id="contenido"><slot/></main>
