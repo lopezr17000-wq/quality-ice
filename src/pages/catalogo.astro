@@ -1,0 +1,6 @@
+---
+import Layout from "../layouts/Layout.astro";
+import productos from "../data/productos.json";
+import Boton from "../components/Boton.astro";
+---
+<Layout title="Catalogo - Quality Ice"><main class="wrap section"><p class="eyebrow">Catalogo</p><h1>Catalogo completo</h1><p class="lead">Todas las piezas de Quality Ice. Plata .925 y moissanita, con certificado GRA. Los precios se consultan por DM en Instagram.</p><div class="grid-3" style="margin-top:24px">{productos.map(p=>(<article class="card"><img class="img" src={p.img} alt={p.alt} width="800" height="533" loading="lazy"/><p class="eyebrow" style="margin-top:14px">{p.categoria}</p><h3>{p.nombre}</h3><p class="muted">{p.desc}</p><p><span class="price">Consultar precio por Instagram</span></p></article>))}</div><div style="margin-top:24px"><Boton href="https://www.instagram.com/qualityice.925" texto="Preguntar por una pieza" /></div></main></Layout>

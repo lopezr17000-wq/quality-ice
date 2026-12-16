@@ -1,0 +1,4 @@
+---
+const { href="https://www.instagram.com/qualityice.925", texto="Pedir por Instagram", variante="dorado" } = Astro.props;
+---
+<a class={variante==="fantasma" ? "btn-ghost" : "btn"} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noopener" : undefined}>{texto}</a>

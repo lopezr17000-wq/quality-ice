@@ -1,0 +1,39 @@
+@font-face{font-family:'Titular';src:url('/fonts/titular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Titular';src:url('/fonts/titular-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Texto';src:url('/fonts/texto.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Texto';src:url('/fonts/texto-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--fondo:#0A0A0A;--fondo-2:#141414;--crema:#F5EFE3;--texto:#F5EFE3;--muted:#C9C2B4;--dorado:#C9A86A;--dorado-2:#E8D5A8;--borde:#2A2A2A;--tarjeta:#171717;--verde:#2E7D5B}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--fondo);color:var(--texto);font-family:'Texto',Arial,sans-serif;line-height:1.65}
+h1,h2,h3{font-family:'Titular',Georgia,serif;line-height:1.1;margin:0 0 12px}h1{font-size:clamp(2.4rem,6vw,4.2rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem)}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}.section{padding:64px 0}.eyebrow{color:var(--dorado);letter-spacing:.28em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+.lead{color:var(--muted);max-width:680px;font-size:1.08rem}.card{background:var(--tarjeta);border:1px solid var(--borde);border-radius:18px;padding:24px}
+.grid-3{display:grid;gap:18px}@media(min-width:800px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.grid-2{display:grid;gap:18px}@media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}}
+img{max-width:100%;height:auto;display:block}.img{border-radius:16px;border:1px solid var(--borde);object-fit:cover;width:100%}
+.btn{display:inline-block;background:var(--dorado);color:#0A0A0A;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;border:1px solid var(--dorado);transition:transform .2s,background .2s}.btn:hover{background:var(--dorado-2);transform:translateY(-1px)}
+.btn-ghost{display:inline-block;background:transparent;color:var(--crema);text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;border:1px solid var(--crema)}
+.badge{display:inline-block;background:#1E2A24;color:#BFE8D2;border:1px solid var(--verde);padding:6px 12px;border-radius:999px;font-size:.85rem}
+.price{color:var(--dorado);font-weight:700}.muted{color:var(--muted)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}.nav a{text-decoration:none}.nav-links{display:flex;gap:18px;flex-wrap:wrap}.nav-links a{color:var(--muted)}.nav-links a:hover{color:var(--crema)}
+.logo{font-family:'Titular',Georgia,serif;font-size:1.35rem;letter-spacing:.18em}.logo small{display:block;font-family:'Texto',Arial,sans-serif;font-size:.6rem;letter-spacing:.32em;color:var(--dorado)}
+footer{border-top:1px solid var(--borde);padding:36px 0;color:var(--muted)}.fade{animation:fade .6s ease both}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid var(--borde);padding:12px 8px;text-align:left}th{color:var(--dorado)}
+input,textarea,select{width:100%;background:#111;border:1px solid var(--borde);color:var(--crema);padding:12px;border-radius:12px;font-family:inherit}label{display:block;margin:14px 0 6px;font-weight:700}
+details{border:1px solid var(--borde);border-radius:14px;padding:16px 18px;margin:12px 0;background:var(--tarjeta)}summary{cursor:pointer;font-weight:700}
+
+/* ===== E3 FINAL: responsive, accesibilidad, animacion segun brief ===== */
+.skip{position:absolute;left:-9999px;top:0;background:var(--dorado);color:#0A0A0A;padding:12px 18px;border-radius:0 0 12px 0;font-weight:700;text-decoration:none;z-index:100}
+.skip:focus{left:0;top:0;outline:3px solid #fff;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--dorado-2);outline-offset:3px;border-radius:8px}
+.btn,.btn-ghost{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.card{transition:transform .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--dorado)}
+/* Animacion segun brief: solo fade-up sutil al cargar + hover suave. Nada que parpadee o se mueva solo. */
+.fade{animation:fadeUp .6s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* Responsive verificado: 360 / 768 / 1280 */
+@media(max-width:768px){.section{padding:44px 0}.nav{flex-direction:column;align-items:flex-start}.nav-links{gap:12px}.nav .btn{width:100%;text-align:center}h1{font-size:2.2rem}}
+@media(min-width:769px) and (max-width:1024px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-3 .card:last-child{grid-column:1/-1}}
+@media(min-width:1280px){.wrap{max-width:1160px}}

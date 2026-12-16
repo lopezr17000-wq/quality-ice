@@ -1,0 +1,6 @@
+---
+import productos from "../data/productos.json";
+import Boton from "./Boton.astro";
+const top = productos.slice(0,3);
+---
+<section class="section" style="background:var(--fondo-2)"><div class="wrap"><p class="eyebrow">Coleccion destacada</p><h2>Las que mas se piden</h2><p class="lead">Las tres piezas que mas aparecen en el Instagram de Quality Ice.</p><div class="grid-3" style="margin-top:22px">{top.map(p=>(<article class="card"><img class="img" src={p.img} alt={p.alt} width="800" height="533" loading="lazy"/><h3 style="margin-top:14px">{p.nombre}</h3><p class="muted">{p.desc}</p><p><span class="badge">{p.tag}</span> &nbsp; <span class="price">Consultar precio por Instagram</span></p></article>))}</div><div style="margin-top:20px"><Boton href="/catalogo" texto="Ver todo el catalogo" /></div></div></section>

@@ -1,0 +1,14 @@
+{
+  "name": "quality-ice",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --port 4321",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verificar": "astro build"
+  },
+  "dependencies": {
+    "astro": "^4.0.0"
+  }
+}
